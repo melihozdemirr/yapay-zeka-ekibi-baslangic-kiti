@@ -1,6 +1,27 @@
 # Yapay zekâ ekibi başlangıç kiti
 
-Bu kit, Claude Code ile kendi yapay zekâ ekibini kurman için hazırlandı. İçindeki ajanlar **boş**: hiçbiri senin işini bilmiyor. Her biri ilk açıldığında seninle bir işe alım görüşmesi yapıyor. Sana sorular soruyor, cevaplarınla kendi iş tanımını yazıyor ve öyle işe başlıyor.
+**Claude Code ile kendi yapay zekâ ekibini kur.** Senarist, metin editörü, trend avcısı, kapak tasarımcısı, video editörü, yayın planlayıcı, analist ve onları yöneten bir genel müdür. Kod bilmene gerek yok.
+
+Ajanların hepsi **boş** geliyor, hiçbiri senin işini bilmiyor. Her biri ilk açıldığında seninle bir **işe alım görüşmesi** yapıyor. Sana sorular soruyor, cevaplarınla kendi iş tanımını yazıyor ve öyle işe başlıyor. Yani kit, senin işine göre kendini kuruyor.
+
+> **English:** A starter kit of 8 blank AI agents for Claude Code (scriptwriter, editor, trend scout, thumbnail designer, video editor, publishing planner, analyst, and a manager). Each agent interviews you on first run and writes its own job description from your answers. Written in Turkish.
+
+## Ekip
+
+| Ajan | Ne yapar | Önerilen model |
+|---|---|---|
+| [Genel Müdür](ajanlar/00-genel-mudur/CLAUDE.md) | Gelen görevi ajanlara dağıtır, sırayı belirler | Sonnet |
+| [Senarist](ajanlar/01-senarist/CLAUDE.md) | Fikri çekilmeye hazır senaryoya çevirir | Sonnet |
+| [Metin Editörü](ajanlar/02-metin-editoru/CLAUDE.md) | Metni sadeleştirir, yapay zekâ kokusunu temizler | Haiku |
+| [Trend Avcısı](ajanlar/03-trend-avcisi/CLAUDE.md) | Konundaki yeni araçları ve tutan içerikleri kaynağıyla bulur | Sonnet |
+| [Kapak ve Karusel Tasarımcısı](ajanlar/04-kapak-tasarimcisi/CLAUDE.md) | YouTube kapağı, Reels kapağı, Instagram karuseli | Sonnet |
+| [Video Editörü](ajanlar/05-video-editoru/CLAUDE.md) | Kurgu, altyazı, uzun videodan kısa kesitler | Sonnet |
+| [Yayın Planlayıcı](ajanlar/06-yayin-planlayici/CLAUDE.md) | Başlık, açıklama ve paylaşım takvimi taslağı | Haiku |
+| [Analist](ajanlar/07-analist/CLAUDE.md) | İstatistikleri okur, neyin neden tuttuğunu söyler | Haiku |
+
+## İndir
+
+Bu sayfanın üstündeki yeşil **Code** düğmesine bas, **Download ZIP** de. Zip'i aç, aşağıdaki adımlarla başla.
 
 ## Neye ihtiyacın var?
 - Ücretli bir Claude planı (Pro ile başlayabilirsin).
@@ -18,7 +39,7 @@ Bu kit, Claude Code ile kendi yapay zekâ ekibini kurman için hazırlandı. İ�
 - İlk ajan işe yarıyorsa ikincisini al. Önerim Metin Editörü (`02-metin-editoru`).
 - Ajanlar birbirleriyle konuşmaz. Biri işini bitirip dosyayı bir klasöre bırakır, diğeri oradan devam eder.
 - Birkaç ajanın olunca `00-genel-mudur` ile işleri dağıtan bir yönetici ekleyebilirsin.
-- Hepsini tek ekrandan yönetmek istersen `ofis kurulumu.md` dosyasına bak.
+- Hepsini tek ekrandan, hatta telefondan yönetmek istersen [ofis kurulumu.md](ofis%20kurulumu.md) dosyasına bak.
 
 ## Model seçimi
 - **Haiku:** hızlı ve hafif. Metin düzeltme, rapor, plan gibi dar işler.
@@ -28,7 +49,7 @@ Bu kit, Claude Code ile kendi yapay zekâ ekibini kurman için hazırlandı. İ�
 Her ajanın dosyasının en üstünde önerilen model yazıyor. Code sekmesinde sohbet kutusunun yanından modeli seçebilirsin.
 
 ## Skill'ler
-Skill, bir işin nasıl yapılacağını anlatan hazır bir el kitabı. `skill-onerileri.md` dosyasında hangi ajana hangi skill'in yakıştığı ve nereden kurulacağı yazıyor. Bu kitte bir tane hazır skill var: `skills/insansi-yazim` (Türkçe metinlerdeki yapay zekâ kokusunu temizler).
+Skill, bir işin nasıl yapılacağını anlatan hazır bir el kitabı. [skill-onerileri.md](skill-onerileri.md) dosyasında hangi ajana hangi skill'in yakıştığı ve nereden kurulacağı yazıyor. Bu kitte bir tane hazır skill var: [`skills/insansi-yazim`](skills/insansi-yazim/SKILL.md) (Türkçe metinlerdeki yapay zekâ kokusunu temizler).
 
 Skill kurmak için klasörü kullanıcı klasöründeki `.claude/skills/` altına kopyala.
 - Windows: `C:\Users\<kullanıcı adın>\.claude\skills\`
@@ -41,9 +62,13 @@ Skill kurmak için klasörü kullanıcı klasöründeki `.claude/skills/` altın
 
 Takıldığın yerde hata mesajını kopyala, Claude'a yapıştır ve "bunu düzelt" de.
 
----
+## Videolar
+Kitin nasıl kullanıldığını zamanlık YouTube kanalında anlatıyorum:
+- Bölüm 1: Claude Code ile kendi yapay zekâ ekibini kur
+- Bölüm 2: Kurduğun ofisi telefondan yönet
 
-## İndirme
-Sağ üstteki yeşil **Code** düğmesine bas, **Download ZIP** de. İndirdiğin zip'i aç, gerisi yukarıda.
+## Katkı
+Kendi işine göre geliştirdiğin bir ajan ya da daha iyi bir işe alım sorusu varsa issue aç ya da pull request gönder. Kit işine yaradıysa bir yıldız bırakman başkalarının da bulmasını kolaylaştırır.
 
-Bu kit zamanlık YouTube kanalındaki "Claude Code ile kendi yapay zekâ ekibini kur" serisi için hazırlandı.
+## Lisans
+MIT. İstediğin gibi kullan, değiştir, paylaş.
